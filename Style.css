@@ -1,0 +1,8 @@
+* { box-sizing: border-box; }
+html,body {
+    margin: 0;/* eemaldab vaikimisi välisvahe (ümber elemendi) */
+    padding: 0;/* eemaldab vaikimisi sisemise vahe (elemendi sees) */
+    font-family: sans-serif;/* määrab fondi tüübi - lihtne, ilma serifidata */
+    background: #000000;/* lehe taust värv */
+    color: #FFFFFF;/* lehe tekstivärv */
+    line-height: 3.6;/* rea kõrgus: 3,6 fondi suurusest (parem loetavus) */
